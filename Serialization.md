@@ -6,6 +6,8 @@ Serialization of J datatypes to MsgPack uses the following verbs:
 
 `packObj`
 
+# Example
+
 To serialize the string "The quick brown fox...":
 
 `packObj 'The quick brown fox...'`
@@ -17,7 +19,9 @@ To serialize the string "The quick brown fox...":
 b6 54 68 65 20 71 75 69 63 6b 20 62 72 6f 77 6e 20 66 6f 78 2e 2e 2e )
 
 
-# To pack a 3x3 array of integers (which is equivalent to a 2D JSON array):
+# Example 2
+
+ To pack a 3x3 array of integers (which is equivalent to a 2D JSON array):
 
 `mat =: 3 3 $ i. 10`
 `insertSpaces packObj mat `
